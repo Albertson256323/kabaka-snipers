@@ -8,7 +8,7 @@
     "forward_test_start_ts": 1786244430379,
     "run_until_ts": null,
     "starting_balance": 30.0,
-    "balance": 53.03,
+    "balance": 55.43,
     "closed_trades": [
       {
         "symbol": "SOL/USDT",
@@ -2229,9 +2229,21 @@
         "outcome": "EXP",
         "r_multiple": 1.8609851919008857,
         "balance_after": 53.03
+      },
+      {
+        "symbol": "SOL/USDT",
+        "type": "SELL",
+        "signal_time": 1797278400000.0,
+        "entry_time": 1797336000000.0,
+        "exit_time": 1797422400000.0,
+        "entry_price": 56.61,
+        "score": 45.6,
+        "outcome": "WIN",
+        "r_multiple": 4.0,
+        "balance_after": 55.43
       }
     ],
-    "last_run": "2026-12-26 10:43 UTC"
+    "last_run": "2026-12-26 16:42 UTC"
   },
   "intraday": {
     "forward_test_start_ts": null,
