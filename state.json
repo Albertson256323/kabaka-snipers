@@ -8,7 +8,7 @@
     "forward_test_start_ts": 1786244430379,
     "run_until_ts": null,
     "starting_balance": 30.0,
-    "balance": 55.43,
+    "balance": 54.98,
     "closed_trades": [
       {
         "symbol": "SOL/USDT",
@@ -2241,9 +2241,21 @@
         "outcome": "WIN",
         "r_multiple": 4.0,
         "balance_after": 55.43
+      },
+      {
+        "symbol": "ETH/USDT",
+        "type": "SELL",
+        "signal_time": 1797422400000.0,
+        "entry_time": 1797436800000.0,
+        "exit_time": 1797465600000.0,
+        "entry_price": 1352.0,
+        "score": 29.3,
+        "outcome": "LOSS",
+        "r_multiple": -1.0,
+        "balance_after": 54.98
       }
     ],
-    "last_run": "2026-12-26 20:33 UTC"
+    "last_run": "2026-12-27 00:14 UTC"
   },
   "intraday": {
     "forward_test_start_ts": null,
